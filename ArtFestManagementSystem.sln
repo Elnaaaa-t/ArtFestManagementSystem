@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtFest.Domain", "ArtFest.Domain\ArtFest.Domain.csproj", "{37F996CF-575A-4FAE-9188-E397C038C0ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtFest.Application", "ArtFest.Application\ArtFest.Application.csproj", "{B84091AB-D917-4E57-96F9-8445D8753426}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtFest.Infrastructure", "ArtFest.Infrastructure\ArtFest.Infrastructure.csproj", "{13AAB3F4-DEAD-4759-9AEE-AE3817BF0494}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtFest.API", "ArtFest.API\ArtFest.API.csproj", "{B5A9F77D-B139-4D4D-AD1F-755B66AD3125}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37F996CF-575A-4FAE-9188-E397C038C0ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37F996CF-575A-4FAE-9188-E397C038C0ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37F996CF-575A-4FAE-9188-E397C038C0ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37F996CF-575A-4FAE-9188-E397C038C0ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B84091AB-D917-4E57-96F9-8445D8753426}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B84091AB-D917-4E57-96F9-8445D8753426}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B84091AB-D917-4E57-96F9-8445D8753426}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B84091AB-D917-4E57-96F9-8445D8753426}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13AAB3F4-DEAD-4759-9AEE-AE3817BF0494}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13AAB3F4-DEAD-4759-9AEE-AE3817BF0494}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13AAB3F4-DEAD-4759-9AEE-AE3817BF0494}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13AAB3F4-DEAD-4759-9AEE-AE3817BF0494}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5A9F77D-B139-4D4D-AD1F-755B66AD3125}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5A9F77D-B139-4D4D-AD1F-755B66AD3125}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5A9F77D-B139-4D4D-AD1F-755B66AD3125}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5A9F77D-B139-4D4D-AD1F-755B66AD3125}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {819DEC44-F84F-4023-87F1-FCC1A174D40C}
+	EndGlobalSection
+EndGlobal

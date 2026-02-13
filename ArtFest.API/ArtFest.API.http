@@ -1,0 +1,6 @@
+@ArtFest.API_HostAddress = http://localhost:5072
+
+GET {{ArtFest.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
